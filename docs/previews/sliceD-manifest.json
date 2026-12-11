@@ -1,0 +1,15 @@
+{
+  "seed": 42,
+  "n_examples": 78717,
+  "n_train": 55100,
+  "n_test": 11811,
+  "relations": [
+    "associated_with",
+    "contacted",
+    "employed_by",
+    "located_at",
+    "no_relation",
+    "transacted_with"
+  ],
+  "version": "20260710T153911567214"
+}

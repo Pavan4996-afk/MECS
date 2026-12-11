@@ -1,0 +1,4 @@
+claim_id,date,patient,treatment,amount,submitted_by,status
+MC-5521,2026-04-03,unknown patient,cardiac scan,4200,Gregory Lambert,fraudulent
+MC-5598,2026-04-17,unknown patient,knee surgery,9800,Gregory Lambert,fraudulent
+MC-5644,2026-05-06,unknown patient,MRI scan,3100,Gregory Lambert,fraudulent

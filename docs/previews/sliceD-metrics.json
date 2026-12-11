@@ -1,0 +1,106 @@
+{
+  "n_test": 11811,
+  "labels": [
+    "associated_with",
+    "contacted",
+    "employed_by",
+    "located_at",
+    "no_relation",
+    "transacted_with"
+  ],
+  "per_relation": {
+    "associated_with": {
+      "precision": 0.8038,
+      "recall": 0.6428,
+      "f1": 0.7144,
+      "support": 1887
+    },
+    "contacted": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 300
+    },
+    "employed_by": {
+      "precision": 0.9432,
+      "recall": 0.899,
+      "f1": 0.9206,
+      "support": 406
+    },
+    "located_at": {
+      "precision": 0.76,
+      "recall": 0.5708,
+      "f1": 0.652,
+      "support": 1631
+    },
+    "no_relation": {
+      "precision": 0.8445,
+      "recall": 0.9376,
+      "f1": 0.8886,
+      "support": 7287
+    },
+    "transacted_with": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 300
+    }
+  },
+  "macro_f1": 0.8626,
+  "micro_f1": 0.8417,
+  "confusion": [
+    [
+      1213,
+      0,
+      7,
+      64,
+      603,
+      0
+    ],
+    [
+      0,
+      300,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      7,
+      0,
+      365,
+      2,
+      32,
+      0
+    ],
+    [
+      76,
+      0,
+      1,
+      931,
+      623,
+      0
+    ],
+    [
+      213,
+      0,
+      14,
+      228,
+      6832,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      300
+    ]
+  ],
+  "val_macro_f1": 0.8687445884486434,
+  "chosen_model": "linear_svc",
+  "chosen_params": {
+    "C": 0.5
+  }
+}

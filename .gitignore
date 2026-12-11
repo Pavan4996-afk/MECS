@@ -1,0 +1,23 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+data/datasets/
+data/models/
+data/external/
+*.sqlite
+*.db
+.DS_Store
+
+# iCloud/Dropbox conflicted-copy artifacts
+* 2.*
+* 2
+
+paper/emb_cache.npz
+
+# local tooling (design-guidance skill), not part of MECS
+.claude/

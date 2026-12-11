@@ -1,0 +1,42 @@
+{
+  "n_unseen": 2526,
+  "n_test": 11811,
+  "masked": {
+    "precision": 0.6170801774423504,
+    "recall": 0.5675086437114805,
+    "f1": 0.5847328966751306,
+    "accuracy": 0.8194774346793349,
+    "f1_real": 0.5847328966751306,
+    "labels": [
+      "associated_with",
+      "employed_by",
+      "located_at",
+      "no_relation"
+    ],
+    "support": {
+      "associated_with": 602,
+      "employed_by": 6,
+      "located_at": 204,
+      "no_relation": 1714
+    }
+  },
+  "unmasked": {
+    "precision": 0.6307628208540197,
+    "recall": 0.5273126678963898,
+    "f1": 0.5647924365596786,
+    "accuracy": 0.8186856690419636,
+    "f1_real": 0.5647924365596786,
+    "labels": [
+      "associated_with",
+      "employed_by",
+      "located_at",
+      "no_relation"
+    ],
+    "support": {
+      "associated_with": 602,
+      "employed_by": 6,
+      "located_at": 204,
+      "no_relation": 1714
+    }
+  }
+}
